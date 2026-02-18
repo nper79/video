@@ -1,0 +1,8 @@
+{
+  "name": "VFX Collage AI",
+  "description": "Uma ferramenta avançada de colagem de vídeos que permite sequenciar clipes com transições cinematográficas e efeitos gerados por IA usando Gemini Veo.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
